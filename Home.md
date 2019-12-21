@@ -11,5 +11,5 @@ A feladat további opcionális elemekkel is bővíthető.
 
 ### A feladat megfogalmazása
 ***
-Amennyiben kátsávos utat feltételezünk, lehetséges, hogy több jármű, esetleg egyéb tárgyak, személyek oly módon hozzák működésbe a szenzorokat, hogy a kiértékelés nem ad értelmes eredményt. A kiértékelés ez esetben az eredmények valamiféle klaszterezését foglalná magában, amely alapján megállapítható, hogy értelmes eredmény született.
+Amennyiben kétsávos utat feltételezünk, lehetséges, hogy több jármű, esetleg egyéb tárgyak, személyek oly módon hozzák működésbe a szenzorokat, hogy a kiértékelés nem ad értelmes eredményt. A kiértékelés ez esetben az eredmények valamiféle klaszterezését foglalná magában, amely alapján megállapítható, hogy értelmes eredmény született.
 
